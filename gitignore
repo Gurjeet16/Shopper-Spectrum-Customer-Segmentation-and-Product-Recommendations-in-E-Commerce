@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Data & artifacts (customize as you prefer)
+data/
+# If you don't want to commit model/data artifacts by default, uncomment:
+# *.pkl
+# *.csv
