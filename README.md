@@ -58,5 +58,3 @@ streamlit run app.py
 - **Product recommendations**: item–item similarity matrix (e.g., cosine similarity over co‑view/ co‑purchase stats) → top‑N similar items.
 - The Streamlit UI exposes both via simple forms.
 
-## License
-Choose a license (e.g., MIT) or remove this section.
